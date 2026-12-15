@@ -1,6 +1,6 @@
 import React from "react";
-import { useBraintreePayPalCheckoutWithVaultSession } from "@paypal/react-paypal-js/sdk-v6";
-import type { UseBraintreePayPalCheckoutWithVaultSessionProps } from "@paypal/react-paypal-js/sdk-v6";
+import { useBraintreePayPalCheckoutWithVaultSession } from "@paypal/react-paypal-js";
+import type { UseBraintreePayPalCheckoutWithVaultSessionProps } from "@paypal/react-paypal-js";
 
 export const BraintreePayPalCheckoutWithVaultButton: React.FC<
   UseBraintreePayPalCheckoutWithVaultSessionProps

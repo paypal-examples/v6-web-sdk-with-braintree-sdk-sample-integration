@@ -18,7 +18,7 @@ Everything in the sibling `src/storeDemo/` directory (Home, BaseProductPage, Bas
 All three prebuilt-button integrations share the same shape:
 
 1. Read the Braintree instance from `useBraintreePayPal()` and gate on `loadingStatus === INSTANCE_LOADING_STATE.RESOLVED`.
-2. Render the matching `BraintreePayPal*Button` from `@paypal/react-paypal-js/sdk-v6` with its props (`amount`, `currency`, etc.).
+2. Render the matching `BraintreePayPal*Button` from `@paypal/react-paypal-js` with its props (`amount`, `currency`, etc.).
 3. In `onApprove`, call `braintreePayPalCheckoutInstance.tokenizePayment(data)` to get a `nonce`.
 4. Post the nonce to your backend (helpers in `../../utils.ts`: `completePayment`, `completePaymentAndVault`, `vaultPaymentMethod`).
 

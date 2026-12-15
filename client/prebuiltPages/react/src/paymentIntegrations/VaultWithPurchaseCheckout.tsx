@@ -4,8 +4,8 @@ import {
   BraintreePayPalCheckoutWithVaultButton,
   INSTANCE_LOADING_STATE,
   useBraintreePayPal,
-} from "@paypal/react-paypal-js/sdk-v6";
-import type { BraintreeApprovalData } from "@paypal/react-paypal-js/sdk-v6";
+} from "@paypal/react-paypal-js";
+import type { BraintreeApprovalData } from "@paypal/react-paypal-js";
 import { useCart } from "../storeDemo/context/useCart";
 import { FlowNav } from "../storeDemo/components/FlowNav";
 import { CartLineItem } from "../storeDemo/components/CartLineItem";

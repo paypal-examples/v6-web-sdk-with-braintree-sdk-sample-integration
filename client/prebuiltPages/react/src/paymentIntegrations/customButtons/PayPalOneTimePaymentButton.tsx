@@ -1,6 +1,6 @@
 import React from "react";
-import { useBraintreePayPalOneTimePaymentSession } from "@paypal/react-paypal-js/sdk-v6";
-import type { UseBraintreePayPalOneTimePaymentSessionProps } from "@paypal/react-paypal-js/sdk-v6";
+import { useBraintreePayPalOneTimePaymentSession } from "@paypal/react-paypal-js";
+import type { UseBraintreePayPalOneTimePaymentSessionProps } from "@paypal/react-paypal-js";
 
 export const PayPalOneTimePaymentButton: React.FC<
   UseBraintreePayPalOneTimePaymentSessionProps
