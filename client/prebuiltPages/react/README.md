@@ -71,7 +71,7 @@ Check the [Braintree Web SDK releases](https://github.com/braintree/braintree-we
 Add this once (e.g. in `App.tsx` or a `global.d.ts`) so TypeScript knows about the global injected by the CDN scripts:
 
 ```tsx
-import type { BraintreeV6Namespace } from "@paypal/react-paypal-js/sdk-v6";
+import type { BraintreeV6Namespace } from "@paypal/react-paypal-js";
 
 declare global {
   interface Window {
@@ -86,7 +86,7 @@ Fetch a client token from your server, then mount the provider:
 
 ```tsx
 import { useEffect, useState } from "react";
-import { BraintreePayPalProvider } from "@paypal/react-paypal-js/sdk-v6";
+import { BraintreePayPalProvider } from "@paypal/react-paypal-js";
 
 function App() {
   const [clientToken, setClientToken] = useState<string | undefined>();
@@ -116,7 +116,7 @@ Gate any consumer of the Braintree instance on the provider being ready:
 import {
   INSTANCE_LOADING_STATE,
   useBraintreePayPal,
-} from "@paypal/react-paypal-js/sdk-v6";
+} from "@paypal/react-paypal-js";
 
 function CheckoutButtons() {
   const { braintreePayPalCheckoutInstance, loadingStatus } =
@@ -232,8 +232,8 @@ When you need a custom button UI, your own layout, or finer-grained control over
 
 ```tsx
 // src/paymentIntegrations/customButtons/PayPalOneTimePaymentButton.tsx
-import { useBraintreePayPalOneTimePaymentSession } from "@paypal/react-paypal-js/sdk-v6";
-import type { UseBraintreePayPalOneTimePaymentSessionProps } from "@paypal/react-paypal-js/sdk-v6";
+import { useBraintreePayPalOneTimePaymentSession } from "@paypal/react-paypal-js";
+import type { UseBraintreePayPalOneTimePaymentSessionProps } from "@paypal/react-paypal-js";
 
 export const PayPalOneTimePaymentButton: React.FC<
   UseBraintreePayPalOneTimePaymentSessionProps
@@ -329,7 +329,7 @@ type BraintreeTokenizePayload = {
 };
 ```
 
-The exhaustive type definitions live in `@paypal/react-paypal-js/sdk-v6` — import from there rather than redeclaring.
+The exhaustive type definitions live in `@paypal/react-paypal-js` — import from there rather than redeclaring.
 
 ## Further reading
 

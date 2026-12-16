@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { HashRouter, Routes, Route } from "react-router-dom";
-import { BraintreePayPalProvider } from "@paypal/react-paypal-js/sdk-v6";
-import type { BraintreeV6Namespace } from "@paypal/react-paypal-js/sdk-v6";
+import { BraintreePayPalProvider } from "@paypal/react-paypal-js";
+import type { BraintreeV6Namespace } from "@paypal/react-paypal-js";
 import { CartProvider } from "./storeDemo/context/CartContext";
 import { Home } from "./storeDemo/pages/Home";
 import { BaseProductPage } from "./storeDemo/pages/BaseProductPage";

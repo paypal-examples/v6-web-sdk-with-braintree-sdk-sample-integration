@@ -4,11 +4,11 @@ import {
   BraintreePayPalBillingAgreementButton,
   INSTANCE_LOADING_STATE,
   useBraintreePayPal,
-} from "@paypal/react-paypal-js/sdk-v6";
+} from "@paypal/react-paypal-js";
 import type {
   BraintreeApprovalData,
   BraintreeOnCancelData,
-} from "@paypal/react-paypal-js/sdk-v6";
+} from "@paypal/react-paypal-js";
 import { FlowNav } from "../storeDemo/components/FlowNav";
 import { vaultPaymentMethod } from "../../utils";
 
